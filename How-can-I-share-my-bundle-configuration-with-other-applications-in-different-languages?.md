@@ -1,4 +1,4 @@
-Sometimes, you might want your bundle configuration to be easily parsed in other languages (such as PHP) or by other applications.  Fortunately, the configuration for `gulp-bundle-assets` is a JSON object, an inter-operable format natively supported my most major programming languages.
+Sometimes, you might want your bundle configuration to be easily parsed in other languages (such as PHP) or by other applications.  Fortunately, the configuration for `gulp-bundle-assets` is a JSON object, an inter-operable format natively supported by most major programming languages.
 
 To expose the JSON object in your bundle config file, you can simply omit the `module.exports = ` and the `;`, and even rename the file as a `.json` if you wish:
 
